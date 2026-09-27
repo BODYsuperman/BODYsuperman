@@ -75,6 +75,17 @@
 - [Tlias-Backend](https://github.com/BODYsuperman/Tlias-Web-Management)
 - [Sky-Takeout](https://github.com/BODYsuperman/sky-take-out)
 
+
+## 🖊️ Latest Articles
+<!-- DEVTO-BLOG-LIST:START -->
+<!-- DEVTO-BLOG-LIST:END --> 
+
+<!-- HASHNODE-BLOG-LIST:START -->
+<!-- HASHNODE-BLOG-LIST:END -->
+
+<!-- MEDIUM-BLOG-LIST:START -->
+- [Build your own AI Skills](https://www.alexsuperman.cn/2026/08/30/Build-your-own-AI-Skills/)
+<!-- MEDIUM-BLOG-LIST:END -->
 ## 📌 Motto
 > *Per aspera ad astra.* 
 > (Through hardships, to the stars)
