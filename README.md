@@ -92,8 +92,7 @@
 - [The Annotated SFT: Fine-Tuning Qwen3-0.6B from Scratch](https://www.alexsuperman.cn/2026/09/20/The-Annotated-SFT-Fine-Tuning-Qwen3-0-6B-from-Scratch/#more)
 <!-- MEDIUM-BLOG-LIST:END -->
 ## 📌 Motto
-> *Per aspera ad astra.* 
-> (Through hardships, to the stars)
+> *Amor Fati.* 
 
 ---
 
