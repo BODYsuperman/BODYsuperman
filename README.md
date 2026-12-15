@@ -51,14 +51,6 @@
     <img src="https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"" />
 </p>
 
-### 📊 GitHub Stats
-
-<div align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BODYsuperman&theme=tokyonight" alt="Profile Details" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BODYsuperman&theme=tokyonight" alt="Repos Per Language" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BODYsuperman&theme=tokyonight" alt="Stats" />
-</div>
-
 ### 📈 Activity Graph
 
 <div align="center">
@@ -73,6 +65,14 @@
 - [![article-translator](https://img.shields.io/badge/article--translator-4285F4?style=flat-square&logo=googlenews&logoColor=white)](https://clawhub.ai/bodysuperman/skills/article-translator)
 
 - [![readme-file-generator](https://img.shields.io/badge/readme--file--generator-4285F4?style=flat-square&logo=googlenews&logoColor=white)](https://clawhub.ai/bodysuperman/skills/readme-file-generator)
+
+### 📊 GitHub Stats
+
+<div align="center">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BODYsuperman&theme=tokyonight" alt="Profile Details" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BODYsuperman&theme=tokyonight" alt="Repos Per Language" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BODYsuperman&theme=tokyonight" alt="Stats" />
+</div>
 
 ## 🌟 My Projects
 - [SmartMed-LangChain4j-RAG](https://github.com/BODYsuperman/SmartMed-LangChain4j-RAG)
