@@ -65,6 +65,15 @@
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=BODYsuperman&theme=react-dark&bg_color=20232a&color=58a6ff&line=58a6ff&point=40c463&area=true&hide_border=true" alt="Activity Graph" />
 </div>
 
+## 📌 My Skills
+[![YouTube Transcriber](https://img.shields.io/badge/YouTube%20Transcriber-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://clawhub.ai/bodysuperman/youtube-transcriber-skill)
+
+[![World News Aggregator](https://img.shields.io/badge/World%20News%20Aggregator-4285F4?style=flat-square&logo=googlenews&logoColor=white)](https://clawhub.ai/bodysuperman/world-news-aggregator-skill)
+
+[![article-translator](https://img.shields.io/badge/article--translator-4285F4?style=flat-square&logo=googlenews&logoColor=white)](https://clawhub.ai/bodysuperman/skills/article-translator)
+
+[![readme-file-generator](https://img.shields.io/badge/readme--file--generator-4285F4?style=flat-square&logo=googlenews&logoColor=white)](https://clawhub.ai/bodysuperman/skills/readme-file-generator)
+
 ## 🌟 My Projects
 - [SmartMed-LangChain4j-RAG](https://github.com/BODYsuperman/SmartMed-LangChain4j-RAG)
 - [LLM RAG Agent Lab](https://github.com/BODYsuperman/LLM-RAG-Agent-Lab)
