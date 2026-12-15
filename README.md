@@ -66,23 +66,19 @@
 </div>
 
 ## 📌 My Skills
-[![YouTube Transcriber](https://img.shields.io/badge/YouTube%20Transcriber-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://clawhub.ai/bodysuperman/youtube-transcriber-skill)
+- [![YouTube Transcriber](https://img.shields.io/badge/YouTube%20Transcriber-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://clawhub.ai/bodysuperman/youtube-transcriber-skill)
 
-[![World News Aggregator](https://img.shields.io/badge/World%20News%20Aggregator-4285F4?style=flat-square&logo=googlenews&logoColor=white)](https://clawhub.ai/bodysuperman/world-news-aggregator-skill)
+- [![World News Aggregator](https://img.shields.io/badge/World%20News%20Aggregator-4285F4?style=flat-square&logo=googlenews&logoColor=white)](https://clawhub.ai/bodysuperman/world-news-aggregator-skill)
 
-[![article-translator](https://img.shields.io/badge/article--translator-4285F4?style=flat-square&logo=googlenews&logoColor=white)](https://clawhub.ai/bodysuperman/skills/article-translator)
+- [![article-translator](https://img.shields.io/badge/article--translator-4285F4?style=flat-square&logo=googlenews&logoColor=white)](https://clawhub.ai/bodysuperman/skills/article-translator)
 
-[![readme-file-generator](https://img.shields.io/badge/readme--file--generator-4285F4?style=flat-square&logo=googlenews&logoColor=white)](https://clawhub.ai/bodysuperman/skills/readme-file-generator)
+- [![readme-file-generator](https://img.shields.io/badge/readme--file--generator-4285F4?style=flat-square&logo=googlenews&logoColor=white)](https://clawhub.ai/bodysuperman/skills/readme-file-generator)
 
 ## 🌟 My Projects
 - [SmartMed-LangChain4j-RAG](https://github.com/BODYsuperman/SmartMed-LangChain4j-RAG)
 - [LLM RAG Agent Lab](https://github.com/BODYsuperman/LLM-RAG-Agent-Lab)
 - [MicroService Lab](https://github.com/BODYsuperman/microservice-lab)
 - [Algorithm Learning Project](https://github.com/BODYsuperman/algorithm-learning-java)
-- [Java Learning Project](https://github.com/BODYsuperman/java-learning-roadmap)
-- [Tlias-Frontend](https://github.com/BODYsuperman/VUE-TLIAS-MANAGEMENT)
-- [Tlias-Backend](https://github.com/BODYsuperman/Tlias-Web-Management)
-- [Sky-Takeout](https://github.com/BODYsuperman/sky-take-out)
 
 
 ## 🖊️ Latest Articles
@@ -93,7 +89,7 @@
 <!-- HASHNODE-BLOG-LIST:END -->
 
 <!-- MEDIUM-BLOG-LIST:START -->
-- [Build your own AI Skills](https://www.alexsuperman.cn/2026/08/30/Build-your-own-AI-Skills/)
+- [The Annotated SFT: Fine-Tuning Qwen3-0.6B from Scratch](https://www.alexsuperman.cn/2026/09/20/The-Annotated-SFT-Fine-Tuning-Qwen3-0-6B-from-Scratch/#more)
 <!-- MEDIUM-BLOG-LIST:END -->
 ## 📌 Motto
 > *Per aspera ad astra.* 
